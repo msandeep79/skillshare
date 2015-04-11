@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+import lib.session
 import os
 import sys
 
